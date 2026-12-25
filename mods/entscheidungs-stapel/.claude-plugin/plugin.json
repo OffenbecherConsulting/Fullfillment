@@ -1,0 +1,9 @@
+{
+  "name": "entscheidungs-stapel",
+  "version": "0.1.0",
+  "description": "Sammelt offene Fragen aus allen Sitzungen dieses Rechners in einem Seitenfenster",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "auto_oeffnen": { "type": "boolean", "title": "Beim Start öffnen", "description": "Öffnet das Fenster beim Start, wenn in anderen Sitzungen Fragen offen sind", "default": true }
+  }
+}

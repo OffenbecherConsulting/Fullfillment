@@ -1,0 +1,12 @@
+{
+  "name": "modell-waechter",
+  "version": "0.1.0",
+  "description": "Warnt, wenn ein teures Modell einfache Arbeit macht oder der Verbrauch plötzlich steigt",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "alarm_usd": { "type": "number", "title": "Alarm ab (US-Dollar in 10 Minuten)", "description": "Verbrauch innerhalb von 10 Minuten, ab dem gewarnt wird", "default": 10 },
+    "agenten_ab": { "type": "number", "title": "Warnung ab so vielen teuren Subagenten", "description": "Zahl teurer Subagenten in einer Runde", "default": 4 },
+    "guenstiges_modell": { "type": "string", "title": "Günstigeres Modell", "description": "Wird vorgeschlagen und bei automatischem Umstellen benutzt", "options": ["sonnet", "haiku"], "default": "sonnet" },
+    "auto_umstellen": { "type": "boolean", "title": "Einfache Subagenten automatisch umstellen", "description": "Startet einfache Subagenten gleich mit dem günstigeren Modell, statt nur zu warnen", "default": false }
+  }
+}

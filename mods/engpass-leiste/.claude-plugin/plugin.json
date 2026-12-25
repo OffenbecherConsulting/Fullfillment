@@ -1,0 +1,10 @@
+{
+  "name": "engpass-leiste",
+  "version": "0.1.0",
+  "description": "Zeigt den aktuellen Engpass aus dem Notion-Cockpit und stellt beim ersten Auftrag die Torfrage",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "cockpit": { "type": "string", "title": "Cockpit-Seite in Notion", "description": "Link zur Seite mit der Zeile „ENGPASS …“. Geht auch mit /engpass <Link>", "default": "" },
+    "torfrage": { "type": "boolean", "title": "Torfrage beim ersten Auftrag", "description": "Claude prüft den ersten Auftrag jeder Sitzung gegen den Engpass", "default": true }
+  }
+}

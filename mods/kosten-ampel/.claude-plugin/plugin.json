@@ -1,0 +1,13 @@
+{
+  "name": "kosten-ampel",
+  "version": "0.1.0",
+  "description": "Kosteneinschätzung vor größeren Aufträgen, laufender Stand und Summe je Projekt",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "gelb_usd": { "type": "number", "title": "Gelb ab (US-Dollar)", "description": "Ab dieser geschätzten Obergrenze wird die Ampel gelb", "default": 5 },
+    "rot_usd": { "type": "number", "title": "Rot ab (US-Dollar)", "description": "Ab dieser Obergrenze wird die Ampel rot und Claude fragt vor dem Start", "default": 20 },
+    "gelb_credits": { "type": "number", "title": "Gelb ab (Credits)", "description": "Credits je Dienst, ab denen die Ampel gelb wird", "default": 50 },
+    "rot_credits": { "type": "number", "title": "Rot ab (Credits)", "description": "Credits je Dienst, ab denen die Ampel rot wird und Claude fragt", "default": 200 },
+    "leiste_ab_usd": { "type": "number", "title": "Leiste ab (US-Dollar)", "description": "Ohne laufende Schätzung erscheint die Leiste erst ab diesem Sitzungswert", "default": 2 }
+  }
+}

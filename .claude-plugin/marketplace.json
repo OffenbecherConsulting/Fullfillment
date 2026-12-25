@@ -1,0 +1,10 @@
+{
+  "name": "fokus-mods",
+  "owner": { "name": "Offenbecher Consulting" },
+  "plugins": [
+    { "name": "kosten-ampel", "source": "./mods/kosten-ampel", "description": "Kosteneinschätzung vor größeren Aufträgen, laufender Stand und Summe je Projekt" },
+    { "name": "modell-waechter", "source": "./mods/modell-waechter", "description": "Warnt, wenn ein teures Modell einfache Arbeit macht oder der Verbrauch plötzlich steigt" },
+    { "name": "engpass-leiste", "source": "./mods/engpass-leiste", "description": "Zeigt den aktuellen Engpass und stellt beim ersten Auftrag die Torfrage" },
+    { "name": "entscheidungs-stapel", "source": "./mods/entscheidungs-stapel", "description": "Sammelt offene Fragen aus allen Sitzungen dieses Rechners" }
+  ]
+}
